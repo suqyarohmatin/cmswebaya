@@ -263,7 +263,3 @@ run().catch((err) => {
   console.error(err);
   process.exit(1);
 });
-
-// Sengaja dibuat salah untuk uji coba CI/CD
-function ujiErrorSengaja( {
-  console.log("Ini pasti error"
