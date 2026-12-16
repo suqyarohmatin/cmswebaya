@@ -50,3 +50,8 @@ pnpm-debug.log*
 # Testing
 .phpunit.result.cache
 .phpunit.cache/
+
+# Ignore backend environment files
+/backend/.env
+/backend/.env.*
+!/backend/.env.example
